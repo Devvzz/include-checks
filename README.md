@@ -2,7 +2,7 @@
 
 INCLUDE uses real exam questions to measure what AI models know in many languages. I look for mistakes in its data. Two checks are done.
 
-## 1. INCLUDE-2.0: at least 4,741 questions have the wrong country
+## 1. INCLUDE-2.0: at least 4,742 questions have the wrong country
 
 [INCLUDE-2.0](https://huggingface.co/datasets/epfl-nlp/include-2.0) (2026) gives every question a country, because it wants to show what models know about each region. I compared it with [EXAMS](https://github.com/mhardalov/exams-qa) (2020), an older collection of school-leaving exams that is partly inside INCLUDE-2.0. In six languages the country follows the language and not the exam:
 
@@ -12,10 +12,10 @@ INCLUDE uses real exam questions to measure what AI models know in many language
 | Serbian | Serbia | 1,362 | 1,299 (Croatia, some Hungary) | 378 | 366 |
 | Turkish | Turkey | 2,715 | 1,184 (North Macedonia) | 923 | 338 |
 | Italian | Italy | 4,277 | 868 (Croatia, some Hungary) | 1,127 | 166 |
-| German | Germany | 1,602 | 175 (Hungary) | 519 | 13 |
+| German | Germany | 1,602 | 176 (Hungary) | 519 | 13 |
 | French | France, Canada | 1,736 | 103 (Hungary) | 295 | 7 |
 
-"Regional" means every question that is not marked `region_agnostic`.
+"Regional" means every question that is not marked `region_agnostic`. In the Croatian subset, 31 of 2,317 questions come from the Hungarian exam; they are not in the total.
 
 Examples:
 
