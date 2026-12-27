@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these checks, please cite them as below."
+title: "Checks of INCLUDE, a test for AI models"
+authors:
+  - family-names: Hila
+    given-names: Devis
+license: MIT
+repository-code: "https://github.com/Devvzz/include-checks"
+keywords:
+  - benchmark
+  - INCLUDE
+  - multilingual evaluation
+  - Albanian
+  - data quality
